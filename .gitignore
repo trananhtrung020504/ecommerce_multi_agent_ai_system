@@ -1,0 +1,93 @@
+# ====================================================================
+# MASTER .GITIGNORE FOR ECOMMERCE FLUTTER MONOREPO
+# Optimized for Node.js, Python/LangGraph, and Flutter/Dart
+# ====================================================================
+
+# Root VS Code Settings (Optional to ignore)
+.vscode/
+
+# CV Highlights and local markdown notes
+cv_highlights*
+*.md
+
+# System Files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.temp
+
+# ====================================================================
+# BACKEND (Node.js/Express)
+# ====================================================================
+backend/node_modules/
+backend/.env
+backend/note_zalopay
+backend/uploads/
+backend/temp/
+
+# ====================================================================
+# CHATBOT (Python/LangGraph)
+# ====================================================================
+chatbot/.env
+chatbot/venv/
+chatbot/.venv/
+chatbot/env/
+chatbot/.env/
+chatbot/checkpoints.db*
+chatbot/__pycache__/
+chatbot/*.pyc
+chatbot/.idea/
+chatbot/*.log
+chatbot/note
+chatbot/bot_improve.ipynb
+chatbot/.ipynb_checkpoints/
+chatbot/.pytest_cache/
+
+# ====================================================================
+# FRONTEND (Flutter/Dart)
+# ====================================================================
+# Flutter/Dart build and tool files
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.pub-cache/
+frontend/.pub/
+frontend/build/
+
+# Android-specific ignores
+frontend/android/.gradle/
+frontend/android/.kotlin/
+frontend/android/app/debug/
+frontend/android/app/profile/
+frontend/android/app/release/
+frontend/android/local.properties
+frontend/android/app/local.properties
+frontend/android/*.keystore
+frontend/android/*.jks
+
+# iOS-specific ignores
+frontend/ios/.symlinks/
+frontend/ios/Pods/
+frontend/ios/Flutter/ephemeral/
+frontend/ios/Flutter/Flutter.framework
+frontend/ios/Flutter/Flutter.podspec
+frontend/ios/Flutter/Generated.xcconfig
+frontend/ios/Flutter/flutter_export_environment.sh
+frontend/ios/Flutter/flutter_export_environment.h
+frontend/ios/local.properties
+frontend/ios/*.p8
+frontend/ios/*.p12
+frontend/ios/*.mobileprovision
+
+# IDE and other files
+frontend/.idea/
+frontend/*.iml
+frontend/*.ipr
+frontend/*.iws
+frontend/analyze_output.txt
+frontend/analyze_output2.txt
+frontend/SOCKET_CONNECTION_FIX_SUMMARY.md
+frontend/SOCKET_REFACTOR_COMPLETION.md
+frontend/SOCKET_USAGE_GUIDE.md
+frontend/Lỗi sai.txt
