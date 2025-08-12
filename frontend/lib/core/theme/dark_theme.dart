@@ -1,0 +1,82 @@
+import 'package:flutter/material.dart';
+
+ThemeData darkTheme = ThemeData(
+  brightness: Brightness.dark,
+  scaffoldBackgroundColor: const Color(0xFF0D1117),
+  colorScheme: ColorScheme.fromSeed(
+    seedColor: const Color(0xFF58A6FF),
+    brightness: Brightness.dark,
+  ).copyWith(
+    surface: const Color(0xFF0D1117),
+    onSurface: const Color(0xFFE6EDF3),
+    surfaceContainerHighest: const Color(0xFF161B22),
+    onSurfaceVariant: const Color(0xFF8B949E),
+    onSecondaryFixedVariant: const Color(0xFF30363D),
+    onInverseSurface: const Color(0xFF8B949E),
+    onPrimary: const Color(0xFFFF6BCB),
+    onPrimaryContainer: const Color(0xFF8B949E),
+    onPrimaryFixed: const Color(0xFFE6EDF3),
+    onSecondary: const Color(0xFFFFFFFF),
+    onPrimaryFixedVariant: const Color(0xFFFF6BCB),
+    onError: const Color(0xFFFF7B72),
+    onSecondaryContainer: const Color(0xFF1A3A2A),
+    onSecondaryFixed: const Color(0xFF3FB950),
+    onTertiary: const Color(0xFFE6EDF3),
+    onTertiaryContainer: const Color(0xFF58A6FF),
+    primaryContainer: const Color(0xFF161B22),
+    secondaryContainer: const Color(0xFF1C2128),
+  ),
+  cardTheme: CardThemeData(
+    color: const Color(0xFF161B22),
+    elevation: 4,
+    shadowColor: Colors.black.withValues(alpha: 0.4),
+    shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+  ),
+  appBarTheme: const AppBarTheme(
+    backgroundColor: Colors.transparent,
+    elevation: 0,
+    scrolledUnderElevation: 0,
+    surfaceTintColor: Colors.transparent,
+    foregroundColor: Color(0xFFE6EDF3),
+    titleTextStyle: TextStyle(
+      color: Color(0xFFE6EDF3),
+      fontSize: 18,
+      fontWeight: FontWeight.w600,
+    ),
+  ),
+  inputDecorationTheme: InputDecorationTheme(
+    filled: true,
+    fillColor: const Color(0xFF161B22),
+    contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
+    border: OutlineInputBorder(
+      borderRadius: BorderRadius.circular(12),
+      borderSide: const BorderSide(color: Color(0xFF30363D)),
+    ),
+    enabledBorder: OutlineInputBorder(
+      borderRadius: BorderRadius.circular(12),
+      borderSide: const BorderSide(color: Color(0xFF30363D)),
+    ),
+    focusedBorder: OutlineInputBorder(
+      borderRadius: BorderRadius.circular(12),
+      borderSide: const BorderSide(color: Color(0xFFFF6BCB), width: 1.5),
+    ),
+    labelStyle: const TextStyle(color: Color(0xFF8B949E)),
+    hintStyle: const TextStyle(color: Color(0xFF484F58)),
+  ),
+  dividerTheme: const DividerThemeData(
+    color: Color(0xFF21262D),
+    thickness: 1,
+  ),
+  textTheme: const TextTheme(
+    headlineLarge: TextStyle(fontSize: 28, fontWeight: FontWeight.bold, color: Color(0xFFE6EDF3)),
+    headlineMedium: TextStyle(fontSize: 22, fontWeight: FontWeight.bold, color: Color(0xFFE6EDF3)),
+    headlineSmall: TextStyle(fontSize: 18, fontWeight: FontWeight.w600, color: Color(0xFFE6EDF3)),
+    titleLarge: TextStyle(fontSize: 16, fontWeight: FontWeight.w600, color: Color(0xFFE6EDF3)),
+    titleMedium: TextStyle(fontSize: 14, fontWeight: FontWeight.w500, color: Color(0xFFE6EDF3)),
+    bodyLarge: TextStyle(fontSize: 14, color: Color(0xFFE6EDF3)),
+    bodyMedium: TextStyle(fontSize: 13, color: Color(0xFFC9D1D9)),
+    bodySmall: TextStyle(fontSize: 12, color: Color(0xFF8B949E)),
+    labelLarge: TextStyle(fontSize: 14, fontWeight: FontWeight.w600, color: Color(0xFFFFFFFF)),
+  ),
+  useMaterial3: true,
+);
